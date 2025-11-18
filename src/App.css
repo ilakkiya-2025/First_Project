@@ -1,0 +1,55 @@
+ img{
+  height: 300px;
+  width: 350px;
+  object-fit: cover;
+  margin-left: 100px;
+
+}
+.pp {
+  margin-left: 150px;
+  align-items: self-start;
+  border-radius: 15px;
+  width: 235px;
+  padding: 4px;
+  padding-left: 15px;
+  color: white;
+  background-color: rgb(52, 162, 240);
+
+}
+.pp p{
+  font-family: Cambria, Cochin, Georgia, Times, serif;
+}
+.pp h3{
+  font-family: Cambria, Cochin, Georgia, Times, serif;
+}
+
+
+.page{
+  margin-left: 10px;
+  margin-bottom: 10px;
+  height: 150px;
+}
+.dark{
+  background-color: black;
+  color: white;
+}
+.light{
+  background-color: white;
+  color: black;
+} 
+
+#age {
+  border: 2px solid black;
+  margin-top: 30px;
+  width: 400px;
+  margin-left: 100px;
+  text-align: center;
+}
+
+#emi {
+  border: 2px solid black;
+  margin-top: 30px;
+  margin-left: 40px;
+  width: 400px;
+  padding: 20px;
+}
